@@ -1,6 +1,6 @@
 # 26M13 — Pemrograman Dasar & Git
 
-Kumpulan jawaban tugas kelas **26M13** untuk mata kuliah **Pemrograman Dasar & Git**. Setiap folder berisi tugas satu pertemuan.
+Kumpulan tugas kelas **26M13** untuk mata kuliah **Pemrograman Dasar & Git**. Setiap folder berisi tugas satu pertemuan.
 
 ## Struktur Repository
 
