@@ -1,0 +1,10 @@
+Tugas 3: Pseudocode menghitung luas persegi panjang
+
+MULAI
+  BACA panjang
+  BACA lebar
+  luas <- panjang x lebar
+  TAMPILKAN luas
+SELESAI
+
+Flowchart: lihat file luas_persegi_panjang.png

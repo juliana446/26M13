@@ -1,0 +1,13 @@
+Tugas 6: Latihan terminal (dijalankan di Git Bash)
+
+cd ~/pemdas/P1
+mkdir latihan
+cd latihan
+touch catatan.txt coba.py
+pwd
+ls
+
+Hasil yang diharapkan:
+- pwd menampilkan folder .../pemdas/P1/latihan
+  (contoh: /c/Users/budi/pemdas/P1/latihan, nama akun berbeda di setiap komputer)
+- ls menampilkan: catatan.txt  coba.py

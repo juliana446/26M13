@@ -1,0 +1,21 @@
+# nama_ascii.py
+# Tantangan: menampilkan nama "Budi Santoso" dalam huruf besar ASCII
+
+print("****   *   *  ****   *****")
+print("*   *  *   *  *   *    *")
+print("****   *   *  *   *    *")
+print("*   *  *   *  *   *    *")
+print("****    ***   ****   *****")
+print()
+print(" ****    *    *   *  *****   ***    ****   ***")
+print("*       * *   **  *    *    *   *  *      *   *")
+print(" ***   *****  * * *    *    *   *   ***   *   *")
+print("    *  *   *  *  **    *    *   *      *  *   *")
+print("****   *   *  *   *    *     ***   ****    ***")
+print()
+print("==========================================")
+print("  Nama   : Budi Santoso")
+print("  NIM    : 2026001")
+print("  Kelas  : MI-1A")
+print("  Prodi  : Manajemen Informatika")
+print("==========================================")
